@@ -1,0 +1,12 @@
+/* Copyright © 2026 Mayank Singh. All rights reserved. */
+@import "tailwindcss";
+
+:root { --accent: #7c5cff; color-scheme: dark; }
+html, body, #root { height: 100%; margin: 0; }
+body { background: #14121c; color: #ece9f7; font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+html.overlay, html.overlay body { background: transparent !important; overflow: hidden; user-select: none; }
+
+@keyframes riri-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+@keyframes riri-spin { to { transform: rotate(360deg); } }
+.riri-pulse { animation: riri-pulse 1.2s ease-in-out infinite; }
+.riri-spin { animation: riri-spin .9s linear infinite; }
