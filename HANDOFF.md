@@ -2,6 +2,8 @@
 
 Copyright © 2026 Mayank Singh. All rights reserved. (Internal code name "Riri": crate `riri`, bundle id `app.riri.desktop`, env var `RIRI_DATA_DIR`, files like `riri.log`. User-facing name is **Hey Computer**.)
 
+> Complete feature list and project history: see PROJECT_CONTEXT.md.
+
 ## What it is
 A desktop voice agent. Two behaviours:
 1. **Dictation** — hold the talk key (default `Alt+Space`), speak, release: offline speech-to-text, text is pasted into the focused field (previous clipboard restored).
